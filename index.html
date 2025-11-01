@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>منصة خدمات بسيطة</title>
+  <style>
+    :root {
+      --black: #1a1a1a;
+      --white: #ffffff;
+      --green: #00a86b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      background: var(--black);
+      color: var(--white);
+      line-height: 1.6;
+      
+    }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; border-radius: 8px; }
+    .container { max-width: 1100px; margin: auto; padding: 0 16px; }
+
+    header {
+      background: var(--black);
+      padding: 16px 0;
+      border-bottom: 2px solid var(--green);
+    }
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand { font-weight: bold; font-size: 22px; color: var(--green); }
+    nav a {
+      margin-left: 20px;
+      color: var(--white);
+      transition: color 0.3s;
+    }
+    nav a:hover { color: var(--green); }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      padding: 40px 0;
+      text-align: center;
+    }
+    .hero h1 { font-size: 28px; color: var(--green); }
+    .hero p { color: #ccc; }
+
+    .btn {
+      display: inline-block;
+      background: var(--green);
+      color: var(--black);
+      padding: 10px 18px;
+      border-radius: 6px;
+      margin-top: 10px;
+      transition: all 0.3s ease;
+    }
+    .btn:hover {
+      background: var(--white);
+      color: var(--black);
+      transform: scale(1.05);
+    }
+
+    .section { margin: 50px 0; }
+    h2 { color: var(--green); margin-bottom: 16px; }
+    .grid { display: grid; gap: 20px; }
+    .services { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+
+    .card {
+      background: var(--white);
+      color: var(--black);
+      padding: 18px;
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .card:hover { transform: translateY(-5px); }
+
+    .portfolio-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+
+    form {
+      background: var(--white);
+      color: var(--black);
+      padding: 20px;
+      border-radius: 10px;
+    }
+    label { display: block; margin-bottom: 6px; font-weight: bold; }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      margin-bottom: 10px;
+    }
+    textarea { min-height: 100px; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 2px solid var(--green);
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="brand">خدماتي</div>
+      <nav>
+        <a href="#services">الخدمات</a>
+        <a href="#portfolio">أعمالنا</a>
+        <a href="#contact">اتصل بنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>خدمات بسيطة ومهارة عالية</h1>
+      <p>إعداد وثائق، تصميم صور، وكتابة إعلانات بطريقة احترافية وسريعة.</p>
+      <a href="#services" class="btn">استكشف الخدمات</a>
+    </section>
+
+    <section id="services" class="section">
+      <h2>الخدمات المتوفرة</h2>
+      <div class="grid services">
+        <div class="card">
+          <h3>إعداد الوثائق</h3>
+          <p>صياغة احترافية لوثائقك الشخصية أو المهنية.</p>
+        </div>
+        <div class="card">
+          <h3>تحرير الإعلانات</h3>
+          <p>إعلانات جذابة تسوق منتجاتك بفعالية.</p>
+        </div>
+        <div class="card">
+          <h3>تصميم الصور</h3>
+          <p>تصاميم أنيقة للمنصات الرقمية والمحتوى المرئي.</p>
+        </div>
+        <div class="card">
+          <h3>خدمات أخرى</h3>
+          <p>استشارات وتنسيق محتوى خاص بك.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="section">
+      <h2>أعمالنا السابقة</h2>
+      <div class="grid portfolio-grid">
+        <img src="https://via.placeholder.com/300x200?text=Work+1" alt="عمل 1" />
+        <img src="https://via.placeholder.com/300x200?text=Work+2" alt="عمل 2" />
+        <img src="https://via.placeholder.com/300x200?text=Work+3" alt="عمل 3" />
+        <img src="https://via.placeholder.com/300x200?text=Work+4" alt="عمل 4" />
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>اتصل بنا</h2>
+      <form id="orderForm">
+        <label for="name">الاسم الكامل</label>
+        <input id="name" type="text" required />
+
+        <label for="email">البريد الإلكتروني</label>
+        <input id="email" type="email" required />
+
+        <label for="message">الرسالة</label>
+        <textarea id="message" required></textarea>
+
+        <button type="submit" class="btn">أرسل الآن</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> خدماتي — تصميم بسيط وفعّال
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const form = document.getElementById('orderForm');
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      alert('تم إرسال رسالتك بنجاح!');
+      form.reset();
+    });
+  </script>
+</body>
+</html>
